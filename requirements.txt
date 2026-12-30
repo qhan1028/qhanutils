@@ -1,3 +1,2 @@
-texttable
 numpy
-pytz
+texttable
